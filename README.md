@@ -58,10 +58,6 @@ These are the projects I am planning on creating over the next few months:
 
 On top of this, I'm going to cover MIT's "The Missing Semester", and look into dual booting my PC to allow me to get properly familiar with Linux.
 
-## GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=2235g3&show_icons=true&theme=default)
-
 ## Contact
 
 - GitHub: [@2235g3](https://github.com/2235g3)
